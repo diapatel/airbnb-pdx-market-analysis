@@ -87,4 +87,4 @@ Excel (Power Query, PivotTables, Data Model, DAX), Power BI Desktop, Azure Maps 
 ## Author
 
 Diya Patel, Data Science major, Portland State University.
-[LinkedIn](#) · [Portfolio](#)
+[LinkedIn](https://www.linkedin.com/in/diyaa-patel/)
