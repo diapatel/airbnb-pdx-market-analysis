@@ -28,8 +28,14 @@ Maya is a new host about to list a property in Portland. She asked seven questio
 ## Dashboard
 
 *<img width="583" height="323" alt="image" src="https://github.com/user-attachments/assets/aa021083-03a0-4216-9f78-630f789af682" />
- `![Page 1](images/dashboard_page1.png)`.)*
-
+ `![Page 1]`.)*<Br>
+ 
+*<img width="584" height="329" alt="image" src="https://github.com/user-attachments/assets/b7bc17d4-c5bb-4ff2-8834-b15d0a340e0d" />
+ `![Page 2]`.)*<Br>
+ 
+ *<img width="577" height="327" alt="image" src="https://github.com/user-attachments/assets/65f8a824-1dec-44d4-b544-a97c20b50f17" />
+ `![Page 3]`.)*
+ 
 - **Page 1, overview:** listing count and price range, a price histogram, an Azure Maps price map, and a stay-length slicer.
 - **Page 2, where and how much:** top 10 neighborhoods by median price and by median revenue, price vs occupancy by neighborhood, and median price by bedroom count.
 - **Page 3, Superhost and reviews:** Superhost vs non-Superhost revenue and occupancy, Superhost share by room type, and a radar chart of the six review sub-scores.
